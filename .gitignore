@@ -1,0 +1,15 @@
+.env*
+*.sqlite*
+*.db
+*.csv
+*.xlsx
+*.geojson
+*.kml
+*.zip
+*.apk
+*.log
+node_modules/
+build/
+dist/
+.gradle/
+__pycache__/

@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+buildDir = file('build/v0.9')
+
+android {
+    namespace 'com.snabbit.frpingrecorder'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.snabbit.frpingrecorder'
+        minSdk 26
+        targetSdk 34
+        versionCode 9
+        versionName '0.9'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions { jvmTarget = '1.8' }
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-location:21.2.0'
+}
